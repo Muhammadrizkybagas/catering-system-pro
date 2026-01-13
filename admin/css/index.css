@@ -1,0 +1,64 @@
+body { 
+    display: flex; 
+    min-height: 100vh; 
+    background: #0f172a; 
+    color: white; 
+    overflow-x: hidden; 
+}
+
+.sidebar { 
+    width: 260px; 
+    position: sticky; 
+    top: 0; 
+    height: 100vh; 
+    z-index: 1000; 
+    background: rgba(15, 23, 42, 0.8); 
+    backdrop-filter: blur(20px); 
+    border-right: 1px solid rgba(255,255,255,0.1); 
+}
+
+.main-content { 
+    flex: 1; 
+    padding: 30px; 
+    overflow-y: auto; 
+}
+
+.nav-link-admin { 
+    color: #94a3b8; 
+    padding: 13px 20px; 
+    display: block; 
+    text-decoration: none; 
+    transition: 0.3s; 
+    border-left: 4px solid transparent; 
+}
+
+.nav-link-admin:hover, .nav-link-admin.active { 
+    background: rgba(56, 189, 248, 0.1); 
+    color: #38bdf8; 
+    border-left: 4px solid #38bdf8; 
+}
+
+.card-stat { 
+    border: none; 
+    transition: 0.3s; 
+    height: 100%; 
+    position: relative; 
+    overflow: hidden; 
+}
+
+.card-stat:hover { 
+    transform: translateY(-5px); 
+}
+
+.btn-tab { 
+    color: #94a3b8; 
+    font-size: 0.7rem; 
+    border: 1px solid rgba(255,255,255,0.1); 
+    padding: 2px 8px; 
+}
+
+.btn-tab.active { 
+    background: #38bdf8; 
+    color: white; 
+    border-color: #38bdf8; 
+}

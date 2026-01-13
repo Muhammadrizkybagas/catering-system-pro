@@ -1,0 +1,86 @@
+body { 
+    display: flex; 
+    min-height: 100vh; 
+    background: #0f172a !important; 
+    color: white; 
+    margin: 0; 
+    font-family: 'Poppins'; 
+}
+
+.sidebar { 
+    width: 260px; 
+    position: sticky; 
+    top: 0; 
+    height: 100vh; 
+    z-index: 1000; 
+    background: rgba(15, 23, 42, 0.9) !important; 
+    backdrop-filter: blur(20px); 
+    border-right: 1px solid rgba(255,255,255,0.1); 
+}
+
+.main-content { 
+    flex: 1; 
+    padding: 30px; 
+    width: calc(100% - 260px); 
+    background: #0f172a !important; 
+}
+
+.nav-link-admin { 
+    color: #94a3b8; 
+    padding: 13px 20px; 
+    display: block; 
+    text-decoration: none; 
+    transition: 0.3s; 
+    border-left: 4px solid transparent; 
+}
+
+.nav-link-admin:hover, .nav-link-admin.active { 
+    background: rgba(56, 189, 248, 0.1); 
+    color: #38bdf8; 
+    border-left: 4px solid #38bdf8; 
+}
+
+.glass-card { 
+    background: rgba(255, 255, 255, 0.03) !important; 
+    border: 1px solid rgba(255, 255, 255, 0.08) !important; 
+    backdrop-filter: blur(10px); 
+    border-radius: 15px; 
+}
+
+.table { 
+    --bs-table-bg: transparent !important; 
+    color: white !important; 
+}
+
+.table thead th { 
+    background: rgba(56, 189, 248, 0.1) !important; 
+    color: #38bdf8 !important; 
+    border-bottom: 2px solid rgba(56, 189, 248, 0.2) !important; 
+    text-transform: uppercase; 
+    font-size: 0.8rem; 
+    padding: 15px !important; 
+}
+
+.avatar-circle { 
+    width: 40px; 
+    height: 40px; 
+    background: linear-gradient(45deg, #38bdf8, #818cf8); 
+    border-radius: 50%; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-weight: bold; 
+    color: white; 
+}
+
+.form-control { 
+    background: rgba(15, 23, 42, 0.5); 
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    color: white !important; 
+}
+
+.form-control:focus { 
+    background: rgba(15, 23, 42, 0.8); 
+    border-color: #38bdf8; 
+    box-shadow: none; 
+}
